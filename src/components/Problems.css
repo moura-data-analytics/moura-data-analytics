@@ -1,0 +1,65 @@
+.problems {
+  background: white;
+}
+
+.problems-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 40px;
+}
+
+.problem-card {
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.05), rgba(30, 64, 175, 0.05));
+  border-radius: 16px;
+  padding: 40px;
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.problem-card:hover {
+  border-color: #2563EB;
+  transform: translateY(-4px);
+}
+
+.problem-icon {
+  width: 64px;
+  height: 64px;
+  background: linear-gradient(135deg, #3B82F6, #1E40AF);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  margin-bottom: 24px;
+}
+
+.problem-question {
+  font-size: 22px;
+  color: var(--primary);
+  margin-bottom: 16px;
+  line-height: 1.4;
+}
+
+.problem-arrow {
+  font-size: 32px;
+  text-align: center;
+  color: #2563EB;
+  margin: 16px 0;
+}
+
+.problem-solution {
+  font-size: 16px;
+  color: var(--text-light);
+  line-height: 1.6;
+}
+
+.problem-solution strong {
+  color: #2563EB;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .problems-grid {
+    grid-template-columns: 1fr;
+  }
+}
